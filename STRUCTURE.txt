@@ -1,0 +1,15 @@
+ai-film-harness/
+├── CLAUDE.md                  # agent đọc đầu tiên (mỏng)
+├── README.md
+├── harness/                   # ENGINE — tái sử dụng giữa mọi phim
+│   ├── pipeline.md            # phase + gate + dependency
+│   ├── conventions.md         # status, staleness, [CẦN XÁC NHẬN], prompt format
+│   ├── new-project.sh
+│   ├── roles/                 # mỗi phase 1 "vai"
+│   │   ├── 00-showrunner.md   ... 07-music-director.md
+│   ├── templates/             # khuôn artifact rỗng
+│   └── prompt-recipes/        # công thức prompt theo tool
+├── project/                   # NỘI DUNG phim hiện tại (agent ghi)
+│   ├── bible.md  style/  characters/  script/  shots/  audio/
+└── state/                     # TRẠNG THÁI thực thi
+    ├── STATE.md  PROGRESS.md  HANDOFF.md  DECISIONS.md
